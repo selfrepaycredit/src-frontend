@@ -5,7 +5,7 @@
  * publish a new release, update this and "apkUrl" in public/app-version.json.
  */
 export const APK_URL =
-  "https://github.com/selfrepaycredit/src-frontend/releases/download/v1.2.6/selfrepaycredit.apk";
+  "https://github.com/selfrepaycredit/src-frontend/releases/download/v1.2.7/selfrepaycredit.apk";
 /**
  * Hero background video. Put the mp4 at public/videos/src-hero.mp4.
  */
