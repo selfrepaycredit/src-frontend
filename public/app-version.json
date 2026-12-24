@@ -1,7 +1,7 @@
 {
-  "version": "1.2.9",
+  "version": "1.3.0",
   "minSupportedVersion": "1.1.0",
-  "apkUrl": "https://github.com/selfrepaycredit/src-frontend/releases/download/v1.2.9/selfrepaycredit.apk",
-  "notes": "SRC update for version 1.2.9 is currently available for installation or update",
+  "apkUrl": "https://github.com/selfrepaycredit/src-frontend/releases/download/v1.3.0/selfrepaycredit.apk",
+  "notes": "SRC update for version 1.3.0 is currently available for installation or update",
   "forceUpdate": false
 }
