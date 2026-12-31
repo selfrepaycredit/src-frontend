@@ -1,0 +1,14 @@
+/* Same colours as the SRC app, light and dark. */
+:root { color-scheme: light; --paper: #F4F2EC; --ink: #0B2540; --muted: #4C5A6B; --gold: #D6B583; --link: #987337; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--paper); color: var(--ink); font: 15px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--link); }
+.home { min-height: 100svh; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; padding: 32px 24px; text-align: center; }
+.home img { border-radius: 18px; }
+h1 { font-size: clamp(1.4rem, 5vw, 2.1rem); line-height: 1.2; margin: 0; max-width: 18ch; }
+.download { background: var(--gold); color: #0B2540; font-weight: 700; text-decoration: none; padding: 12px 32px; border-radius: 12px; }
+.download:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.home nav { display: flex; gap: 20px; font-size: 0.8rem; }
+.legal { max-width: 68ch; margin: 0 auto; padding: 32px 24px 64px; }
+.legal h1 { margin: 24px 0 8px; }
+.legal h2 { font-size: 1.15rem; margin: 28px 0 8px; }
