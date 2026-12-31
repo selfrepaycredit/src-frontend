@@ -5,7 +5,7 @@
  * publish a new release, update this and "apkUrl" in public/app-version.json.
  */
 export const APK_URL =
-  "https://github.com/Salvatore-droid/selfrepaycredit-flutter/releases/download/v1.2.3/selfrepaycredit.apk";
+  "https://github.com/Salvatore-droid/selfrepaycredit-flutter/releases/download/v1.3.6/selfrepaycredit.apk";
 /**
  * Hero background video. Put the mp4 at public/videos/src-hero.mp4.
  */
